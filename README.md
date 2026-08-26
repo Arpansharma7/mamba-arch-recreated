@@ -12,7 +12,6 @@ This project is an educational implementation of Mamba, a state space model (SSM
 .
 ├── train.py       # Training script
 ├── generate.py    # Text generation / inference script
-└── .gitignore
 ```
 
 ## Requirements
